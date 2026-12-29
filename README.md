@@ -88,6 +88,12 @@ Check your setup:
 stellar-scenario doctor
 ```
 
+`doctor --output json` (the default) writes a bare JSON array of
+diagnostic objects to stdout. `--output jsonl` currently writes the same
+pretty-printed, multi-line array. [Issue #3](https://github.com/butiploka/stellar-scenario-kit/issues/3)
+tracks the planned switch to compact, single-line JSONL. Use `--output text`
+for a human-readable list on stderr, with each check marked `ok` or `FAIL`.
+
 ## Quick start
 
 ```bash
